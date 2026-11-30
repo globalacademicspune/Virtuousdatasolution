@@ -15,7 +15,7 @@ export default function Contact() {
             <div className="space-y-8">
               <div className="flex items-center gap-5">
                 <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary"><Mail size={20}/></div>
-                <div><p className="text-sm text-muted-foreground uppercase font-bold tracking-widest">Email</p><p className="font-bold">hello@vds.com</p></div>
+                <div><p className="text-sm text-muted-foreground uppercase font-bold tracking-widest">Email</p><p className="font-bold">hr@virtuousdatasolution.com</p></div>
               </div>
               <div className="flex items-center gap-5">
                 <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary"><Phone size={20}/></div>
